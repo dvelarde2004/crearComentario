@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Comentarios</string>
+    <string name="title_create_comment">Creación de un nuevo comentario</string>
+    <string name="label_comment_name">Poner nombre al nuevo comentario</string>
+    <string name="hint_comment_name">Introduce el nombre del comentario</string>
+    <string name="label_comment_text">Texto del nuevo Comentario</string>
+    <string name="hint_comment_text">Escribe el texto del comentario</string>
+    <string name="button_create">CREAR</string>
+    <string name="label_select_comment">Seleccione un comentario</string>
+    <string name="button_view">VER</string>
+    <string name="label_view_comment">Ver comentario</string>
+    <string name="button_delete">ELIMINAR</string>
+    <string name="no_comments">No hay comentarios</string>
+    <string name="select_comment">Selecciona un comentario</string>
+    <string name="comment_created">Comentario creado correctamente</string>
+    <string name="comment_deleted">Comentario eliminado correctamente</string>
+    <string name="fill_all_fields">Por favor, rellena todos los campos</string>
+    <string name="select_comment_to_view">Por favor, selecciona un comentario para ver</string>
+    <string name="select_comment_to_delete">Por favor, selecciona un comentario para eliminar</string>
+    <string name="confirm_delete">¿Estás seguro de que quieres eliminar este comentario?</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancelar</string>
+</resources>
